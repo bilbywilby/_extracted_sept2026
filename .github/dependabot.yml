@@ -4,3 +4,11 @@ updates:
     directory: "/legacy-health-insurance-navigator-main/legacy-health-insurance-navigator-main"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "bun"
+    directory: "/equicare-public-healthcare-equity-utility-main/equicare-public-healthcare-equity-utility-main"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "bun"
+    directory: "/fairmed-pa-public-healthcare-equity-utility-main/fairmed-pa-public-healthcare-equity-utility-main"
+    schedule:
+      interval: "weekly"
