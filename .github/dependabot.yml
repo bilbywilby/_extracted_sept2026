@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: "bun"
+    directory: "/legacy-health-insurance-navigator-main/legacy-health-insurance-navigator-main"
+    schedule:
+      interval: "weekly"
